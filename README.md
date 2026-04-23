@@ -39,16 +39,3 @@ I enjoy designing pipelines that transform messy, raw data into clean, trusted d
 </p>
 
 ---
-
-### GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=godinho98&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=godinho98&layout=compact&theme=default&hide_border=true" height="150" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=godinho98&style=flat-square&color=0a66c2" alt="profile views" />
-</p>
