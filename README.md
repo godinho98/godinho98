@@ -1,6 +1,6 @@
 # Daniel Godinho
 
-**Analytics Engineer & Data Analyst** — transforming raw data into reliable, decision-ready outputs
+**Data engineer** 
 
 [![Email](https://img.shields.io/badge/Email-contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:godinho019614@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/daniel-godinho-almeida)
