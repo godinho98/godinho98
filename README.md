@@ -9,9 +9,9 @@
 
 ## About me
 
-Analytics Engineer and Data Analyst with hands-on experience in data transformation, structured analysis and building reliable data workflows. I focus on data quality, clean architecture and producing outputs that are reproducible and well-documented.
+Data Engineer with hands-on experience in data transformation, structured analysis and building reliable data workflows. I focus on data quality, clean architecture and producing outputs that are reproducible and well-documented.
 
-- 🔧 Currently building projects with **Python, SQL, PySpark**, **Databricks**, **Power BI** and **dbt**
+- 🔧 Currently building projects with **Python, SQL, PySpark**, **Databricks**, **Power BI** and **Snowflake**
 - 📐 Deepening my knowledge in **data modelling** and **analytical engineering**
 - 🌍 Relocating to **Cork, Ireland** in October 2026 — open to opportunities
 - 📫 Open to connect — reach out via LinkedIn or email
